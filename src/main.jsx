@@ -1,0 +1,19 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+import "flowbite/dist/flowbite.min.css";
+import "flowbite/dist/flowbite.min.js";
+// import '@fortawesome/react-fontawesome/css/all.min.css'
+// import '@fortawesome/fontawesome-svg-core/css/all.min.css'
+import '@fortawesome/fontawesome-free/css/all.min.css'
+
+
+
+createRoot(document.getElementById('root')).render(
+
+  <StrictMode>
+    <App />
+  </StrictMode>
+
+)
